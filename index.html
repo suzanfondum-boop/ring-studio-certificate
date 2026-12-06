@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Подарок для двоих — Ring Studio</title>
 <meta name="description" content="Сертификат Ring Studio на скидку 10% на обручальные кольца">
-<meta name="theme-color" content="#ececee">
+<meta name="theme-color" content="#fafafa">
 <meta property="og:title" content="Подарок для двоих — Ring Studio">
 <meta property="og:description" content="Вам передали сертификат на скидку 10% на обручальные кольца">
 <style>
   :root{
-    --purple:#403f4a; --silver:#acadb2; --light:#eaeaeb; --grey:#646464; --bg:#ececee;
+    --purple:#403f4a; --silver:#acadb2; --light:#eaeaeb; --grey:#646464; --bg:#fafafa;
     --h: min(58svh, 560px, calc(76vw * 1.6731));
     --w: calc(var(--h) / 1.6731);
     --ease: cubic-bezier(.65,.05,.25,1);
@@ -18,12 +18,12 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:auto}
-  html{background:#e1e1e4}
+  html{background:#f3f3f5}
   header,.stage,.actions,footer{flex:none}
   body{
     min-height:100svh; display:flex; flex-direction:column; align-items:center;
     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; color:var(--purple);
-    background: radial-gradient(120% 80% at 50% 0%, #f6f6f7 0%, var(--bg) 55%, #e1e1e4 100%);
+    background: radial-gradient(120% 80% at 50% 0%, #fff 0%, var(--bg) 55%, #f3f3f5 100%);
     overflow-x:hidden; -webkit-tap-highlight-color:transparent;
   }
   header{padding:clamp(20px,5svh,48px) 20px 0; text-align:center}
@@ -46,7 +46,7 @@
     perspective:1600px; transition: transform 1.6s var(--slide), translate .5s ease;
   }
   .flip{position:relative; width:100%; height:100%; transform-style:preserve-3d; transition: transform .9s var(--ease)}
-  .face{position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden; border-radius:2px; overflow:hidden; box-shadow:0 6px 16px -10px rgba(30,30,40,.16)}
+  .face{position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden; border-radius:2px; overflow:hidden; box-shadow:0 14px 32px -16px rgba(30,30,40,.24), 0 0 0 1px rgba(64,63,74,.04)}
   .face svg{width:100%; height:100%; display:block}
   .back{transform:rotateY(180deg)}
   .stage.flipped .flip{transform:rotateY(180deg)}
